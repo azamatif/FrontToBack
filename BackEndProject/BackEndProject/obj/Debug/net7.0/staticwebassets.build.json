@@ -1,0 +1,46 @@
+{
+  "Version": 1,
+  "Hash": "geMn3fDMYcF530sp8viCTqlF6DIhcEI3m/qdP0XgbIA=",
+  "Source": "BackEndProject",
+  "BasePath": "_content/BackEndProject",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [
+    {
+      "Identity": "/Users/arzufarajova/Desktop/backendp/BackEndProject/BackEndProject/obj/Debug/net7.0/scopedcss/bundle/BackEndProject.styles.css",
+      "SourceId": "BackEndProject",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/arzufarajova/Desktop/backendp/BackEndProject/BackEndProject/obj/Debug/net7.0/scopedcss/bundle/",
+      "BasePath": "_content/BackEndProject",
+      "RelativePath": "BackEndProject.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/arzufarajova/Desktop/backendp/BackEndProject/BackEndProject/obj/Debug/net7.0/scopedcss/bundle/BackEndProject.styles.css"
+    },
+    {
+      "Identity": "/Users/arzufarajova/Desktop/backendp/BackEndProject/BackEndProject/obj/Debug/net7.0/scopedcss/projectbundle/BackEndProject.bundle.scp.css",
+      "SourceId": "BackEndProject",
+      "SourceType": "Computed",
+      "ContentRoot": "/Users/arzufarajova/Desktop/backendp/BackEndProject/BackEndProject/obj/Debug/net7.0/scopedcss/projectbundle/",
+      "BasePath": "_content/BackEndProject",
+      "RelativePath": "BackEndProject.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/Users/arzufarajova/Desktop/backendp/BackEndProject/BackEndProject/obj/Debug/net7.0/scopedcss/projectbundle/BackEndProject.bundle.scp.css"
+    }
+  ]
+}

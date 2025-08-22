@@ -1,0 +1,199 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'https' " />
+  <PropertyGroup Condition=" '$(RunConfiguration)' == 'http' " />
+  <ItemGroup>
+    <None Remove="Models\Common\" />
+    <None Remove="Properties\wwwroot\favicon.ico" />
+    <None Remove="Properties\wwwroot\logo--footer.png" />
+    <None Remove="Properties\wwwroot\logo.png" />
+    <None Remove="Properties\wwwroot\others\best-seller-author.jpg" />
+    <None Remove="Properties\wwwroot\others\blog-grid-1.jpg" />
+    <None Remove="Properties\wwwroot\others\blog-grid-2.jpg" />
+    <None Remove="Properties\wwwroot\others\blog-grid-3.jpg" />
+    <None Remove="Properties\wwwroot\others\blog-grid-4.jpg" />
+    <None Remove="Properties\wwwroot\others\blog-img-big-1.jpg" />
+    <None Remove="Properties\wwwroot\others\blog-img-big-2.jpg" />
+    <None Remove="Properties\wwwroot\others\blog-img-big-3.jpg" />
+    <None Remove="Properties\wwwroot\others\brand-1.jpg" />
+    <None Remove="Properties\wwwroot\others\brand-2.jpg" />
+    <None Remove="Properties\wwwroot\others\brand-3.jpg" />
+    <None Remove="Properties\wwwroot\others\brand-4.jpg" />
+    <None Remove="Properties\wwwroot\others\brand-5.jpg" />
+    <None Remove="Properties\wwwroot\others\brand-6.jpg" />
+    <None Remove="Properties\wwwroot\others\cat-gal-large.png" />
+    <None Remove="Properties\wwwroot\others\cat-gal-mid-2.png" />
+    <None Remove="Properties\wwwroot\others\cat-gal-mid.png" />
+    <None Remove="Properties\wwwroot\others\cat-gal-small-2.jpg" />
+    <None Remove="Properties\wwwroot\others\cat-gal-small.png" />
+    <None Remove="Properties\wwwroot\others\client-1.png" />
+    <None Remove="Properties\wwwroot\others\client-2.png" />
+    <None Remove="Properties\wwwroot\others\client-3.png" />
+    <None Remove="Properties\wwwroot\others\client-4.png" />
+    <None Remove="Properties\wwwroot\others\client-5.png" />
+    <None Remove="Properties\wwwroot\others\home-blog-1.jpg" />
+    <None Remove="Properties\wwwroot\others\home-blog-2.jpg" />
+    <None Remove="Properties\wwwroot\others\home-side-promo.jpg" />
+    <None Remove="Properties\wwwroot\products\cart-product-1.jpg" />
+    <None Remove="Properties\wwwroot\products\product-1.jpg" />
+    <None Remove="Properties\wwwroot\products\product-10.jpg" />
+    <None Remove="Properties\wwwroot\products\product-11.jpg" />
+    <None Remove="Properties\wwwroot\products\product-12.jpg" />
+    <None Remove="Properties\wwwroot\products\product-13.jpg" />
+    <None Remove="Properties\wwwroot\products\product-2.jpg" />
+    <None Remove="Properties\wwwroot\products\product-3.jpg" />
+    <None Remove="Properties\wwwroot\products\product-4.jpg" />
+    <None Remove="Properties\wwwroot\products\product-5.jpg" />
+    <None Remove="Properties\wwwroot\products\product-6.jpg" />
+    <None Remove="Properties\wwwroot\products\product-7.jpg" />
+    <None Remove="Properties\wwwroot\products\product-8.jpg" />
+    <None Remove="Properties\wwwroot\products\product-9.jpg" />
+    <None Remove="Properties\wwwroot\products\product-details-1.jpg" />
+    <None Remove="Properties\wwwroot\products\product-details-2.jpg" />
+    <None Remove="Properties\wwwroot\products\product-details-3.jpg" />
+    <None Remove="Properties\wwwroot\products\product-details-4.jpg" />
+    <None Remove="Properties\wwwroot\products\product-details-5.jpg" />
+    <None Remove="Properties\wwwroot\" />
+    <None Remove="Properties\Controllers\" />
+    <None Remove="Data\" />
+    <None Remove="Properties\wwwroot\ assets\" />
+    <None Remove="Properties\wwwroot\ assets\css\main.css" />
+    <None Remove="Properties\wwwroot\ assets\css\plugins.css" />
+    <None Remove="Properties\wwwroot\ assets\css\" />
+    <None Remove="Properties\wwwroot\ assets\icon\author-logo.png" />
+    <None Remove="Properties\wwwroot\ assets\icon\eng-flag.png" />
+    <None Remove="Properties\wwwroot\ assets\icon\germany-flag.png" />
+    <None Remove="Properties\wwwroot\ assets\icon\payment.png" />
+    <None Remove="Properties\wwwroot\ assets\icon\quotation.png" />
+    <None Remove="Properties\wwwroot\ assets\icon\" />
+    <None Remove="Properties\wwwroot\ assets\js\ajax-mail.js" />
+    <None Remove="Properties\wwwroot\ assets\js\custom.js" />
+    <None Remove="Properties\wwwroot\ assets\js\plugins.js" />
+    <None Remove="Properties\wwwroot\ assets\js\" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\best-seller-bg.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-2-slider-1.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-2-slider-2.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-3-slider-1.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-3-slider-2.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-4-slider-1.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-4-slider-2.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-slider-1-ai.png" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\home-slider-2-ai.png" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-contained.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-full.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-mid.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-small-with-text.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-small.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-with-text-2--small.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-with-text-2.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-with-text-big.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\promo-banner-with-text.jpg" />
+    <None Remove="Properties\wwwroot\ assets\bg-images\" />
+    <None Remove="ViewModels\" />
+    <None Remove="Mapping\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Models\Common\" />
+    <Folder Include="Properties\wwwroot\" />
+    <Folder Include="Properties\Controllers\" />
+    <Folder Include="Data\" />
+    <Folder Include="Properties\wwwroot\ assets\" />
+    <Folder Include="Properties\wwwroot\ assets\css\" />
+    <Folder Include="Properties\wwwroot\ assets\icon\" />
+    <Folder Include="Properties\wwwroot\ assets\js\" />
+    <Folder Include="Properties\wwwroot\ assets\bg-images\" />
+    <Folder Include="ViewModels\" />
+    <Folder Include="Mapping\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Properties\wwwroot\favicon.ico">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="Properties\wwwroot\logo--footer.png" />
+    <Content Include="Properties\wwwroot\logo.png" />
+    <Content Include="Properties\wwwroot\others\best-seller-author.jpg" />
+    <Content Include="Properties\wwwroot\others\blog-grid-1.jpg" />
+    <Content Include="Properties\wwwroot\others\blog-grid-2.jpg" />
+    <Content Include="Properties\wwwroot\others\blog-grid-3.jpg" />
+    <Content Include="Properties\wwwroot\others\blog-grid-4.jpg" />
+    <Content Include="Properties\wwwroot\others\blog-img-big-1.jpg" />
+    <Content Include="Properties\wwwroot\others\blog-img-big-2.jpg" />
+    <Content Include="Properties\wwwroot\others\blog-img-big-3.jpg" />
+    <Content Include="Properties\wwwroot\others\brand-1.jpg" />
+    <Content Include="Properties\wwwroot\others\brand-2.jpg" />
+    <Content Include="Properties\wwwroot\others\brand-3.jpg" />
+    <Content Include="Properties\wwwroot\others\brand-4.jpg" />
+    <Content Include="Properties\wwwroot\others\brand-5.jpg" />
+    <Content Include="Properties\wwwroot\others\brand-6.jpg" />
+    <Content Include="Properties\wwwroot\others\cat-gal-large.png" />
+    <Content Include="Properties\wwwroot\others\cat-gal-mid-2.png" />
+    <Content Include="Properties\wwwroot\others\cat-gal-mid.png" />
+    <Content Include="Properties\wwwroot\others\cat-gal-small-2.jpg" />
+    <Content Include="Properties\wwwroot\others\cat-gal-small.png" />
+    <Content Include="Properties\wwwroot\others\client-1.png" />
+    <Content Include="Properties\wwwroot\others\client-2.png" />
+    <Content Include="Properties\wwwroot\others\client-3.png" />
+    <Content Include="Properties\wwwroot\others\client-4.png" />
+    <Content Include="Properties\wwwroot\others\client-5.png" />
+    <Content Include="Properties\wwwroot\others\home-blog-1.jpg" />
+    <Content Include="Properties\wwwroot\others\home-blog-2.jpg" />
+    <Content Include="Properties\wwwroot\others\home-side-promo.jpg" />
+    <Content Include="Properties\wwwroot\products\cart-product-1.jpg" />
+    <Content Include="Properties\wwwroot\products\product-1.jpg" />
+    <Content Include="Properties\wwwroot\products\product-10.jpg" />
+    <Content Include="Properties\wwwroot\products\product-11.jpg" />
+    <Content Include="Properties\wwwroot\products\product-12.jpg" />
+    <Content Include="Properties\wwwroot\products\product-13.jpg" />
+    <Content Include="Properties\wwwroot\products\product-2.jpg" />
+    <Content Include="Properties\wwwroot\products\product-3.jpg" />
+    <Content Include="Properties\wwwroot\products\product-4.jpg" />
+    <Content Include="Properties\wwwroot\products\product-5.jpg" />
+    <Content Include="Properties\wwwroot\products\product-6.jpg" />
+    <Content Include="Properties\wwwroot\products\product-7.jpg" />
+    <Content Include="Properties\wwwroot\products\product-8.jpg" />
+    <Content Include="Properties\wwwroot\products\product-9.jpg" />
+    <Content Include="Properties\wwwroot\products\product-details-1.jpg" />
+    <Content Include="Properties\wwwroot\products\product-details-2.jpg" />
+    <Content Include="Properties\wwwroot\products\product-details-3.jpg" />
+    <Content Include="Properties\wwwroot\products\product-details-4.jpg" />
+    <Content Include="Properties\wwwroot\products\product-details-5.jpg" />
+    <Content Include="Properties\wwwroot\ assets\css\main.css" />
+    <Content Include="Properties\wwwroot\ assets\css\plugins.css" />
+    <Content Include="Properties\wwwroot\ assets\icon\author-logo.png" />
+    <Content Include="Properties\wwwroot\ assets\icon\eng-flag.png" />
+    <Content Include="Properties\wwwroot\ assets\icon\germany-flag.png" />
+    <Content Include="Properties\wwwroot\ assets\icon\payment.png" />
+    <Content Include="Properties\wwwroot\ assets\icon\quotation.png" />
+    <Content Include="Properties\wwwroot\ assets\js\ajax-mail.js" />
+    <Content Include="Properties\wwwroot\ assets\js\custom.js" />
+    <Content Include="Properties\wwwroot\ assets\js\plugins.js" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\best-seller-bg.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-2-slider-1.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-2-slider-2.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-3-slider-1.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-3-slider-2.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-4-slider-1.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-4-slider-2.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-slider-1-ai.png" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\home-slider-2-ai.png" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-contained.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-full.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-mid.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-small-with-text.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-small.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-with-text-2--small.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-with-text-2.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-with-text-big.jpg" />
+    <Content Include="Properties\wwwroot\ assets\bg-images\promo-banner-with-text.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="7.0.0" />
+  </ItemGroup>
+</Project>

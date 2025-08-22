@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/arzufarajova/Desktop/backendp/BackEndProject/BackEndProject/obj/Debug/net7.0/scopedcss/projectbundle/BackEndProject.bundle.scp.css",
+      "PackagePath": "staticwebassets/BackEndProject.bundle.scp.css"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.BackEndProject.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.build.BackEndProject.props",
+      "PackagePath": "build\\BackEndProject.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildMultiTargeting.BackEndProject.props",
+      "PackagePath": "buildMultiTargeting\\BackEndProject.props"
+    },
+    {
+      "Id": "obj/Debug/net7.0/staticwebassets/msbuild.buildTransitive.BackEndProject.props",
+      "PackagePath": "buildTransitive\\BackEndProject.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
